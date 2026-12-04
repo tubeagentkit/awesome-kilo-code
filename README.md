@@ -16,13 +16,13 @@ Kilo Code ships with a large official marketplace of skills, MCP servers, and ag
 > npx skills add tubeagentkit/youtube-transcript-skills
 > ```
 >
-> Try it: *"Summarize this video and tell me what channel it's from: <a YouTube URL>"* — Kilo Code fetches the transcript and channel info in one call. Powered by the free tier of [getyoutubetranscript.com](https://getyoutubetranscript.com) (100 credits, no card required). Also available as a remote MCP server if you'd rather connect it that way — see [tubeagentkit/youtube-mcp](https://github.com/tubeagentkit/youtube-mcp).
+> Try it: *"Summarize this video and tell me what channel it's from: <a YouTube URL>"* — Kilo Code fetches the transcript and channel info in one call. Powered by [getyoutubetranscript.com](https://getyoutubetranscript.com) (see [pricing](https://getyoutubetranscript.com/pricing) for plans and credits). Also available as a remote MCP server if you'd rather connect it that way — see [tubeagentkit/youtube-mcp](https://github.com/tubeagentkit/youtube-mcp).
 
 ---
 
 ## Quick Start
 
-1. **Install Kilo Code** — [VS Code extension](https://marketplace.visualstudio.com/items?itemName=kilocode.Kilo-Code) or the [kilocode CLI](https://github.com/Kilo-Org/kilocode). Free tier included, no account required to start.
+1. **Install Kilo Code** — [VS Code extension](https://marketplace.visualstudio.com/items?itemName=kilocode.Kilo-Code) or the [kilocode CLI](https://github.com/Kilo-Org/kilocode).
 2. **Browse the official marketplace** from inside the editor (`Kilo Code: Browse Marketplace`) — this is where the built-in skills/MCP servers/agents below live.
 3. **Try the featured skill above**, then explore what else is here.
 
@@ -62,7 +62,7 @@ Real, independently-built tools that work with Kilo Code (verified active as of 
 
 Kilo Code connects to any standard MCP server, not just the ones pre-configured in its marketplace. A few real, actively-maintained ones worth knowing about beyond what's already listed above:
 
-- [**tubeagentkit/youtube-mcp**](https://github.com/tubeagentkit/youtube-mcp) — YouTube transcripts, video/channel search, channel browsing, playlist extraction. Free tier, OAuth 2.1 or API key.
+- [**tubeagentkit/youtube-mcp**](https://github.com/tubeagentkit/youtube-mcp) — YouTube transcripts, video/channel search, channel browsing, playlist extraction. Metered credits ([pricing](https://getyoutubetranscript.com/pricing)), OAuth 2.1 or API key.
 - [**context7**](https://github.com/upstash/context7) — Up-to-date library documentation, already in Kilo's own marketplace but worth knowing works everywhere.
 - [**playwright-mcp**](https://github.com/microsoft/playwright-mcp) — Official Microsoft browser automation MCP server, also in Kilo's marketplace.
 
