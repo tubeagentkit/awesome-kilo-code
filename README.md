@@ -53,6 +53,7 @@ Real, independently-built tools that work with Kilo Code (verified active as of 
 - [**kilocode-agents**](https://github.com/galpt/kilocode-agents) — Prompt and agent presets for stronger multi-agent workflows in Kilo Code.
 - [**KiloCode-CustomModes-DualDesign**](https://github.com/Nikolay-Shirokov/KiloCode-CustomModes-DualDesign) — A dual-role custom mode setup for structured design + implementation workflows.
 - [**kilocode-rules**](https://github.com/shanefully-done/kilocode-rules) — A ruleset for keeping Kilo Code's output consistent across a project.
+- [**kilo-free-search**](https://github.com/terry2010/kilo-free-search) — Keyless web search plugin for Kilo CLI: 25 free engines with failure-aware fallback, no API key required.
 
 *This section is honestly small — Kilo Code's third-party ecosystem is still young relative to its 27k-star install base. If you've built something real for Kilo Code, open a PR.*
 
