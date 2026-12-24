@@ -47,6 +47,7 @@ The [`Kilo-Org/kilo-marketplace`](https://github.com/Kilo-Org/kilo-marketplace) 
 
 Real, independently-built tools that work with Kilo Code (verified active as of 2026-09-27, not abandoned):
 
+- [**FinShield for Kilo CLI**](https://github.com/finogeeks/finsafe/tree/main/integrations/kilo/windows) — Adds Windows AppContainer protection to Kilo CLI's local interactive TUI on Windows x64, with native component setup and current-process protection status.
 - [**codexmate**](https://github.com/SakuraByteCore/codexmate) — One dashboard for all your local AI coding agents: switch providers, manage sessions, and orchestrate tasks across Codex, Claude Code, Gemini CLI, KiloCode, OpenClaw and more. Local-first, zero cloud.
 - [**Superlearn**](https://github.com/raiyanyahya/Superlearn) — Learn anything, deeply, from inside Claude Code, Codex, or Kilo Code.
 - [**agentMemory**](https://github.com/webzler/agentMemory) — Persistent memory layer to reduce AI hallucinations; zero-config, works with Cline, RooCode, and KiloCode.
